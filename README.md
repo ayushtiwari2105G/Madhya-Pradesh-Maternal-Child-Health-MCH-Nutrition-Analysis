@@ -33,10 +33,9 @@ The dashboard consists of **four analytical pages and one hidden district-level 
 
 **Purpose:** Provide a high-level overview of Madhya Pradesh's maternal and child health status.
 ## Dashboard Preview
+![Executive Overview Dashboard](MP_Health_Analysis_1.png)
 
 ### Page 1: Executive Overview
-
-![Executive Overview Dashboard](MP_Health_Analysis_1.png)
 Key visualizations:
 - Executive KPI cards displaying 4+ ANC visits, institutional births, under-five stunting, and child anaemia.
 - Interactive district-level choropleth map.
@@ -47,7 +46,7 @@ Key visualizations:
 ### Page 2: Maternal Continuum of Care
 
 **Purpose:** Evaluate maternal healthcare utilization, service delivery gaps, and financial protection.
-
+![Executive Overview Dashboard](MP_Health_Analysis_2.png)
 Key visualizations:
 - Maternal healthcare continuum:
   - First-trimester ANC registration.
@@ -64,7 +63,7 @@ Key visualizations:
 ### Page 3: Child Nutrition and Healthcare
 
 **Purpose:** Monitor child malnutrition, anaemia, immunization, and essential healthcare interventions.
-
+![Executive Overview Dashboard](MP_Health_Analysis_3.png)
 Key visualizations:
 - Under-five stunting.
 - Under-five wasting.
@@ -79,7 +78,7 @@ Key visualizations:
 ### Page 4: Socio-Demographic Drivers and Policy Insights
 
 **Purpose:** Explore relationships between social determinants and maternal and child health outcomes.
-
+![Executive Overview Dashboard](MP_Health_Analysis_4.png)
 Key visualizations:
 
 **1. Socio-Demographic KPI Cards**
@@ -407,7 +406,7 @@ The dashboard is intended as a public health analytics and decision-support prot
 ---
 
 ## 9. How to Run the Project
-
+Download Interactive Power BI Report (MP_MCH_Dashboard.pbix) | View Cleaned NFHS-5 Dataset (MP_MCH_Analysis_Ready.csv)
 1. Clone or download this GitHub repository.
 2. Download the Power BI file: `MP_MCH_Dashboard.pbix`.
 3. Install Microsoft Power BI Desktop.
