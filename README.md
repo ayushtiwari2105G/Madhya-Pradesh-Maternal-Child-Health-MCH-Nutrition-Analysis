@@ -36,7 +36,7 @@ The dashboard consists of **four analytical pages and one hidden district-level 
 
 ### Page 1: Executive Overview
 
-![Executive Overview Dashboard](Screenshot 2026-11-29 103352.png)
+![Executive Overview Dashboard](MP_Health_Analysis_1.png)
 Key visualizations:
 - Executive KPI cards displaying 4+ ANC visits, institutional births, under-five stunting, and child anaemia.
 - Interactive district-level choropleth map.
