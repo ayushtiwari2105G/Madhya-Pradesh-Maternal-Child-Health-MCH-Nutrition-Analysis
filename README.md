@@ -1,261 +1,179 @@
-# Madhya Pradesh Maternal & Child Health (MCH) and Nutrition Analytics Dashboard | NFHS-5
+# <div align="center">🇮🇳 Madhya Pradesh Maternal & Child Health (MCH) and Nutrition Analytics Dashboard | NFHS-5</div>
 
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-Data%20Modeling-blue)
-![Healthcare Analytics](https://img.shields.io/badge/Domain-Healthcare%20Analytics-2E7D32)
-![Dataset](https://img.shields.io/badge/Data-NFHS--5-orange)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+<div align="center">
 
-## 1. Project Overview
+### Transforming Public Health Data into District-Level Insights
 
-The **Madhya Pradesh Maternal & Child Health (MCH) and Nutrition Analytics Dashboard** is a multi-page Business Intelligence project developed using Microsoft Power BI and district-level data from the **National Family Health Survey (NFHS-5)**.
+**An Interactive Business Intelligence Project | Madhya Pradesh, India**
 
-The project analyzes maternal healthcare access, child malnutrition, anaemia, immunization, women's education, adolescent marriage, and health insurance coverage across 51 districts of Madhya Pradesh.
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Data%20Modeling-2874A6?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power%20Query-ETL-2176AE?style=flat-square)
+![NFHS-5](https://img.shields.io/badge/Data-NFHS--5-238636?style=flat-square)
+![Domain](https://img.shields.io/badge/Domain-Public%20Health%20Analytics-8E44AD?style=flat-square)
 
-The objective is to transform public health survey data into interactive, decision-oriented dashboards that help identify regional healthcare disparities, assess social determinants of health, and prioritize districts requiring targeted public health interventions.
-
-### Business Objectives
-
-- Benchmark district-level performance across maternal healthcare and child nutrition indicators.
-- Identify geographical disparities in maternal and child health outcomes.
-- Examine relationships between women's education, child marriage, adolescent pregnancy, and healthcare access.
-- Analyze public versus private institutional delivery and associated out-of-pocket expenditure.
-- Develop a DAX-driven district prioritization framework to support evidence-based policy planning.
-- Present complex public health indicators through interactive visualizations and district-level drill-through analysis.
+**51 Districts | 4 Analytical Dashboards | 1 District-Level Drill-through Page**
 
 ---
 
-## 2. Dashboard Architecture
+## 📌 PROJECT OVERVIEW
 
-The dashboard consists of **four analytical pages and one hidden district-level drill-through page**.
+The **Madhya Pradesh Maternal & Child Health (MCH) and Nutrition Analytics Dashboard** is an interactive Business Intelligence project developed using Microsoft Power BI and district-level data from the National Family Health Survey (NFHS-5), 2019–21.
 
-### Page 1: Executive Overview
+The project integrates multiple dimensions of public health, including maternal healthcare access, child nutrition, anaemia, immunization, women's education, adolescent marriage and health insurance coverage.
 
-**Purpose:** Provide a high-level overview of Madhya Pradesh's maternal and child health status.
-## Dashboard Preview
-![Executive Overview Dashboard](MP_Health_Analysis_1.png)
+The objective is to transform complex survey indicators into meaningful visual insights, identify geographical disparities and develop a district-level intervention prioritization framework.
 
-### Page 1: Executive Overview
-Key visualizations:
-- Executive KPI cards displaying 4+ ANC visits, institutional births, under-five stunting, and child anaemia.
-- Interactive district-level choropleth map.
-- District comparison using composite vulnerability and priority categories.
-- Interactive district slicer.
-- Navigation buttons connecting all analytical pages.
-
-### Page 2: Maternal Continuum of Care
-
-**Purpose:** Evaluate maternal healthcare utilization, service delivery gaps, and financial protection.
-![Executive Overview Dashboard](MP_Health_Analysis_2.png)
-Key visualizations:
-- Maternal healthcare continuum:
-  - First-trimester ANC registration.
-  - Four or more ANC visits.
-  - IFA consumption for 180+ days.
-  - Institutional deliveries.
-  - Postnatal care.
-- Public versus private institutional delivery comparison.
-- District-wise out-of-pocket delivery expenditure.
-- Secondary-axis combination chart to compare healthcare utilization (%) with expenditure (₹).
-
-**Analytical focus:** Identify districts experiencing gaps in maternal healthcare utilization and higher financial burdens associated with private healthcare services.
-
-### Page 3: Child Nutrition and Healthcare
-
-**Purpose:** Monitor child malnutrition, anaemia, immunization, and essential healthcare interventions.
-![Executive Overview Dashboard](MP_Health_Analysis_3.png)
-Key visualizations:
-- Under-five stunting.
-- Under-five wasting.
-- Severe wasting.
-- Child anaemia (6–59 months).
-- ORS treatment for childhood diarrhoea.
-- Zinc co-treatment coverage.
-- Full immunization and basic vaccination benchmarks.
-
-**Analytical focus:** Compare nutritional vulnerabilities with preventive and clinical healthcare interventions to identify areas requiring improved nutrition and child healthcare services.
-
-### Page 4: Socio-Demographic Drivers and Policy Insights
-
-**Purpose:** Explore relationships between social determinants and maternal and child health outcomes.
-![Executive Overview Dashboard](MP_Health_Analysis_4.png)
-Key visualizations:
-
-**1. Socio-Demographic KPI Cards**
-
-- Women with 10+ years of schooling.
-- Child marriage (women married before age 18).
-- Teen pregnancy (15–19 years).
-- Health insurance coverage.
-
-**2. District-Level Correlation Analysis**
-
-Scatter plot comparing:
-- X-axis: Women with 10+ years of schooling (%).
-- Y-axis: Child marriage before age 18 (%).
-- District-level observations.
-- State-average reference lines.
-
-The visualization helps investigate the relationship between female education and child marriage across districts.
-
-**3. Key Influencers Visual**
-
-Power BI Key Influencers visual to explore factors associated with variations in:
-- Child anaemia.
-- Four or more ANC visits.
-
-**4. Strategic Policy Action Matrix**
-
-A conditional-formatting matrix that assigns automated district priority categories:
-
-| Priority | Policy Interpretation |
-|---|---|
-| P1 | High-priority intervention |
-| P2 | Targeted public health intervention |
-| P3 | Routine monitoring and best-practice scaling |
-
-### Hidden Page: District Profile
-
-**Purpose:** Provide a detailed district-level health and nutrition scorecard.
-
-Features:
-- Right-click district selection.
-- Drill-through functionality from maps, scatter plots, and matrices.
-- District-specific maternal healthcare indicators.
-- Child nutrition and anaemia indicators.
-- Socio-demographic indicators.
-- Policy priority classification.
+**The project is designed as a data-driven public health decision-support and analytical prototype.**
 
 ---
 
-## 3. Technology Stack
+## 🎯 PROJECT OBJECTIVES
 
-| Technology | Application |
-|---|---|
-| Microsoft Power BI Desktop | Dashboard development and visualization |
-| Power Query | Data cleaning and transformation |
-| DAX | Calculated measures and policy prioritization |
-| Data Modeling | Relationship management and analytical structure |
-| NFHS-5 | Primary public health dataset |
-| Power BI Key Influencers | Exploratory driver analysis |
-| Conditional Formatting | District-level risk classification |
-
-**Core Skills Demonstrated:**
-
-- Healthcare Data Analytics
-- Business Intelligence
-- Data Visualization
-- DAX Measures and Calculated Logic
-- Data Cleaning and Transformation
-- Statistical Correlation Analysis
-- KPI Development
-- Interactive Dashboard Design
-- Drill-Through and Cross-Filtering
-- Public Health Data Interpretation
+| Objective | Analytical Focus |
+|:---:|---|
+| 01 | Evaluate maternal healthcare performance across 51 districts. |
+| 02 | Examine gaps across the maternal continuum of care. |
+| 03 | Analyse child malnutrition, anaemia and immunization indicators. |
+| 04 | Investigate relationships between women's education and child marriage. |
+| 05 | Compare public and private institutional delivery patterns and expenditure. |
+| 06 | Develop a DAX-based district prioritization framework. |
+| 07 | Support exploratory, evidence-based public health planning. |
 
 ---
 
-## 4. Data Model and Indicators
+## 📊 DASHBOARD AT A GLANCE
 
-**Dataset:** `MP_MCH_Analysis_Ready`
-
-**Geographical coverage:** 51 districts of Madhya Pradesh.
-
-**Data grain:** One record per district.
-
-The dataset uses standardized indicator prefixes to organize the analytical variables.
-
-| Prefix | Indicator Category |
-|---|---|
-| ANC_ | Antenatal and maternal healthcare |
-| Child_ | Child nutrition, anaemia, and healthcare |
-| Women_ | Women's education and socio-demographic indicators |
-| OOP_ | Out-of-pocket healthcare expenditure |
-| Health_ | Health insurance coverage |
-
-### Major Indicators
-
-**Maternal Healthcare**
-- First-trimester registration.
-- Four or more ANC visits.
-- IFA consumption for 180+ days.
-- Institutional delivery.
-- Postnatal care.
-- Public and private facility delivery.
-- Average out-of-pocket delivery expenditure.
-
-**Child Health and Nutrition**
-- Under-five stunting.
-- Under-five wasting.
-- Severe wasting.
-- Child anaemia (6–59 months).
-- ORS treatment.
-- Zinc co-treatment.
-- Full immunization.
-
-**Socio-Demographic Indicators**
-- Women's schooling (10+ years).
-- Child marriage (before 18 years).
-- Teen pregnancy (15–19 years).
-- Health insurance coverage.
+| Parameter | Details |
+|:---:|:---:|
+| Geographical Coverage | 51 Districts of Madhya Pradesh |
+| Data Source | NFHS-5 (2019–21) |
+| Analytical Pages | 4 |
+| Drill-through Page | 1 Hidden District Profile Page |
+| BI Platform | Microsoft Power BI |
+| Data Transformation | Power Query |
+| Analytical Language | DAX |
+| Domain | Maternal, Child Health & Nutrition |
 
 ---
 
-## 5. DAX Measures and Analytical Logic
+# 📈 DASHBOARD SHOWCASE
 
-### A. Formatted KPI Measures
+## 01 | EXECUTIVE OVERVIEW
 
-**Women with 10+ Years of Schooling**
+### Maternal & Child Health: State-Level Performance and District Benchmarking
 
-```dax
-KPI Women Schooling =
-FORMAT(
-    AVERAGE(
-        MP_MCH_Analysis_Ready[Women_10Plus_Schooling_Pct]
-    ),
-    "0.0"
-) & "%"
-```
+<img src="MP_Health_Analysis_1.png" width="100%" alt="Executive Overview Dashboard"/>
 
-**Child Marriage**
+**STATE-LEVEL KEY PERFORMANCE INDICATORS**
 
-```dax
-KPI Child Marriage =
-FORMAT(
-    AVERAGE(
-        MP_MCH_Analysis_Ready[Child_Marriage_Under18_Pct]
-    ),
-    "0.0"
-) & "%"
-```
+| Indicator | State-Level Value |
+|:---:|:---:|
+| Composite MCH Score | **51.13** |
+| Institutional Births | **90.7%** |
+| 4+ ANC Visits | **57.8%** |
+| Child Stunting (Under 5) | **35.4%** |
+| Child Wasting (Under 5) | **19.3%** |
+| Child Anaemia | **71.7%** |
 
-**Teen Pregnancy**
+**ANALYTICAL PURPOSE**
 
-```dax
-KPI Teen Pregnancy =
-FORMAT(
-    AVERAGE(
-        MP_MCH_Analysis_Ready[Teen_Pregnancy_15_19_Pct]
-    ),
-    "0.0"
-) & "%"
-```
+Identify geographical variations and establish a comparative baseline for maternal and child health performance.
 
-**Health Insurance Coverage**
+---
 
-```dax
-KPI Health Insurance =
-FORMAT(
-    AVERAGE(
-        MP_MCH_Analysis_Ready[Health_Insurance_Pct]
-    ),
-    "0.0"
-) & "%"
-```
+## 02 | MATERNAL CONTINUUM OF CARE
 
-### B. Automated District Policy Recommendation Engine
+### Maternal Healthcare Utilization, Service Delivery and Financial Protection
 
-A DAX-based prioritization framework was developed to assign policy recommendations based on district-level indicators.
+<img src="MP_Health_Analysis_2.png" width="100%" alt="Maternal Continuum of Care Dashboard"/>
+
+**STATE-LEVEL KEY PERFORMANCE INDICATORS**
+
+| Indicator | State-Level Value |
+|:---:|:---:|
+| First Trimester ANC | **75.7%** |
+| IFA Consumption – 180 Days | **32.5%** |
+| 4+ ANC Visits | **57.8%** |
+| Maternal PNC | **83.8%** |
+
+**ANALYTICAL PURPOSE**
+
+Explore gaps in maternal healthcare utilization and variations in financial expenditure associated with delivery services.
+
+---
+
+## 03 | CHILD NUTRITION, ANAEMIA & IMMUNIZATION
+
+### District-Level Nutritional Vulnerability and Child Healthcare Benchmarks
+
+<img src="MP_Health_Analysis_3.png" width="100%" alt="Child Nutrition and Anaemia Dashboard"/>
+
+**STATE-LEVEL KEY PERFORMANCE INDICATORS**
+
+| Indicator | State-Level Value |
+|:---:|:---:|
+| Child Stunting (Under 5) | **35.4%** |
+| Child Wasting (Under 5) | **19.3%** |
+| Child Anaemia | **71.7%** |
+| Full Vaccination | **78.9%** |
+
+**ANALYTICAL PURPOSE**
+
+Examine the distribution of childhood nutritional challenges and compare districts on preventive and essential child healthcare indicators.
+
+---
+
+## 04 | SOCIO-DEMOGRAPHIC DRIVERS & STRATEGIC POLICY ACTION
+
+### Understanding the Relationship Between Social Development and Public Health
+
+<img src="MP_Health_Analysis_4.png" width="100%" alt="Socio-Demographic Analysis Dashboard"/>
+
+**STATE-LEVEL KEY PERFORMANCE INDICATORS**
+
+| Indicator | State-Level Value |
+|:---:|:---:|
+| Women with 10+ Years of Schooling | **27.9%** |
+| Child Marriage (Below 18 Years) | **23.2%** |
+| Teen Pregnancy (15–19 Years) | **5.2%** |
+| Health Insurance Coverage | **38.5%** |
+
+**ANALYTICAL PURPOSE**
+
+Explore how women's education, social conditions and healthcare access vary across districts and relate to selected public health indicators.
+
+---
+
+## 🧠 DISTRICT-LEVEL INTERVENTION PRIORITIZATION
+
+An important component of the project is a DAX-based rule-driven prioritization framework.
+
+The framework assigns districts to three project-defined analytical categories.
+
+| Priority Category | Interpretation |
+|:---:|---|
+| 🔴 **P1 – High Priority** | Districts flagged for focused intervention. |
+| 🟡 **P2 – Targeted Intervention** | Districts requiring specific improvement measures. |
+| 🟢 **P3 – Routine Monitoring** | Districts suitable for continued monitoring and best-practice scaling. |
+
+
+*These categories and thresholds are project-defined analytical rules, not official government classifications.*
+
+---
+---
+
+## 💻 DAX & ANALYTICAL IMPLEMENTATION
+
+<div align="left">
+
+The project leverages **Data Analysis Expressions (DAX)** to develop calculated measures, dynamic KPIs, district-level classifications and automated policy recommendations.
+
+### Example: Automated Policy Recommendation Engine
+
+A rule-based DAX measure developed to generate district-level policy recommendations using socio-demographic and health indicators.
+
+**DAX Measure — `Primary Policy Action`**
 
 ```dax
 Primary Policy Action =
@@ -296,176 +214,192 @@ SWITCH(
 )
 ```
 
-**Policy interpretation:**
+### Other DAX Applications
 
-- P1: Prioritize districts with high child marriage, low women's schooling, or inadequate health insurance coverage.
-- P2: Focus on districts with elevated child stunting.
-- P3: Continue routine monitoring and scale effective practices.
+- Dynamic KPI calculations and percentage formatting.
+- District-level performance classification.
+- Conditional policy recommendation logic.
+- Average-based health indicator measures.
+- Interactive measures responding to district slicers and filters.
 
-*Note: These thresholds and recommendations are project-defined analytical rules, not official government risk classifications.*
-
----
-
-## 6. Key Analytical Findings
-
-The following observations were explored through district-level visualizations and comparisons.
-
-### 1. Women's Education and Child Marriage
-
-The district-level scatter plot indicates an inverse relationship between women's educational attainment and child marriage.
-
-Districts with lower female schooling, including Sheopur, Jhabua, and Rajgarh, show comparatively higher child marriage prevalence, while districts such as Bhopal and Balaghat demonstrate lower prevalence.
-
-**Public health implication:** Strengthening girls' secondary education, school retention, and adolescent awareness programs can be important components of child marriage prevention strategies.
-
-### 2. Urban Outlier Analysis
-
-Indore demonstrates comparatively high female educational attainment, yet its child marriage indicator remains higher than some other districts with lower educational attainment.
-
-**Public health implication:** Educational attainment alone may not explain all district-level differences. Migration, socioeconomic conditions, and intra-district inequalities should also be investigated.
-
-### 3. Financial Protection and Healthcare Expenditure
-
-District-level comparisons of health insurance coverage, institutional delivery patterns, and out-of-pocket expenditure help identify potential financial protection gaps.
-
-**Public health implication:** Strengthening awareness and enrollment under schemes such as Ayushman Bharat PM-JAY and improving access to eligible maternal healthcare entitlements can support financial protection.
-
-### 4. ORS and Zinc Treatment Gap
-
-The comparison between ORS utilization and zinc co-treatment highlights differences in the adoption of essential diarrhoea management interventions.
-
-**Public health implication:** Improving awareness among ASHA and ANM workers and strengthening the availability and use of ORS and zinc can support better childhood diarrhoea management.
-
-*Analytical note: District-level associations are exploratory and do not establish causation. District averages may also conceal differences within districts.*
+</div>
 
 ---
 
-## 7. Technical Challenges and Solutions
+## 🔍 KEY ANALYTICAL OBSERVATIONS
 
-During dashboard development, several practical Power BI challenges were addressed.
+<div align="left">
 
-### Challenge 1: Mixed-Scale Visual Distortion
+### 01. Women's Education and Child Marriage
 
-**Problem:** Combining out-of-pocket expenditure (₹) with healthcare indicators (%) caused percentage values to appear compressed because the two measures have different scales.
+The district-level scatter plot explores the relationship between women's educational attainment and child marriage prevalence, helping identify districts that may require targeted educational and social interventions.
 
-**Solution:**
-- Used a Line and Stacked Column Chart.
-- Configured a secondary Y-axis for expenditure.
-- Maintained the primary percentage axis within a 0–100% range.
+### 02. District-Level Outliers
 
-**Learning:** Handling multiple measurement scales in a single analytical visualization.
+Indore emerges as an interesting observation in the women's education versus child marriage comparison, highlighting the importance of examining district-level variations rather than relying exclusively on aggregate statistics.
 
-### Challenge 2: Misleading Pie-Chart Proportions
+### 03. Maternal Healthcare and Financial Protection
 
-**Problem:** Independent prevalence indicators such as anaemia, stunting, and wasting do not represent parts of a common whole and therefore should not be presented as pie-chart proportions.
+Public and private institutional delivery patterns, health insurance coverage and out-of-pocket expenditure provide a framework for examining differences in healthcare access and financial protection across districts.
 
-**Solution:**
-- Replaced pie charts with clustered bar and column charts.
-- Applied semantic color coding.
-- Added direct data labels for easier comparison.
+### 04. Child Diarrhoea Management
 
-**Learning:** Selecting appropriate visualizations based on the statistical meaning of the underlying data.
+ORS and zinc treatment indicators enable district-level comparisons of essential childhood diarrhoea-management interventions.
 
-### Challenge 3: Scatter Plot Cross-Filtering
+**Analytical Note:** These observations are exploratory and based on district-level aggregate data. Correlation does not establish causation.
 
-**Problem:** Applying the global district slicer to the correlation scatter plot reduced the visualization to a single district observation.
-
-**Solution:**
-- Used Power BI's Edit Interactions functionality.
-- Disabled the district slicer's interaction with the correlation scatter plot.
-- Retained slicer functionality for other dashboard visuals.
-
-**Learning:** Managing visual interactions to preserve analytical context while maintaining dashboard interactivity.
-
-### Challenge 4: District-Level Policy Prioritization
-
-**Problem:** Comparing multiple health and socio-demographic indicators manually makes district-level prioritization difficult.
-
-**Solution:**
-- Developed a DAX-based conditional recommendation engine.
-- Created P1, P2, and P3 priority classifications.
-- Used conditional formatting to communicate intervention priorities.
-
-**Learning:** Translating healthcare indicators into actionable, rule-based analytical outputs.
+</div>
 
 ---
 
-## 8. Potential Public Health Applications
+## ⚙️ TECHNICAL CHALLENGES & SOLUTIONS
 
-The dashboard can support exploratory decision-making in the following areas:
+<div align="center">
 
-- Identifying districts requiring stronger maternal healthcare interventions.
-- Monitoring child nutrition and anaemia burdens.
-- Understanding the relationship between education and adolescent health.
-- Examining district-level healthcare expenditure disparities.
-- Supporting evidence-based prioritization of nutrition and maternal health programs.
-- Identifying geographical gaps in healthcare coverage.
+| Technical Challenge | Implementation / Solution |
+|:---|:---|
+| Mixed measurement scales | Secondary Y-axis for expenditure and percentage indicators |
+| Chart interpretation | Appropriate visualization selection for different health indicators |
+| Scatter plot cross-filtering | Power BI Edit Interactions to preserve district-level observations |
+| District prioritization | DAX-based conditional recommendation engine |
+| Complex district comparisons | Interactive maps, slicers and drill-through analysis |
+| Dashboard readability | KPI cards, data labels, conditional formatting and visual hierarchy |
 
-The dashboard is intended as a public health analytics and decision-support prototype, not a substitute for official government monitoring systems or clinical decision-making.
+### POWER BI FEATURES APPLIED
+
+`Interactive Slicers` · `Cross-filtering` · `Drill-through` · `Geographical Mapping`
+
+`DAX Measures` · `Power Query` · `Combo Charts` · `Scatter Plots`
+
+`Conditional Formatting` · `Key Influencers`
+
+</div>
 
 ---
 
-## 9. How to Run the Project
-1. Clone or download this GitHub repository.
-2. Download the Power BI file: `MP_MCH_Dashboard.pbix`.
-3. Install Microsoft Power BI Desktop.
-4. Open the `.pbix` file.
-5. Navigate through the four analytical pages using the dashboard navigation buttons.
-6. Use district slicers to explore geographical differences.
-7. Right-click a district and select **Drill through → District Profile** to view its detailed scorecard.
+## 🛠️ TECHNOLOGY STACK
+
+<div align="center">
+
+| Technology | Application |
+|:---:|:---|
+| **Microsoft Power BI Desktop** | Interactive dashboard development |
+| **Power Query** | Data cleaning and transformation |
+| **DAX** | KPI calculations and prioritization logic |
+| **Microsoft Excel** | Data preparation |
+| **NFHS-5** | Primary public health dataset |
+
+### SKILLS DEMONSTRATED
+
+`Healthcare Analytics` · `Business Intelligence` · `Power BI` · `DAX`
+
+`Power Query` · `Data Modeling` · `Data Visualization` · `Public Health Research` · `Exploratory Data Analysis`
+
+</div>
 
 ---
 
-## 10. Data Source and References
-Download Interactive Power BI Report (mp_child_maternal_analysis.pbit) | View Cleaned NFHS-5 Dataset (MP_MCH_Analysis_Ready.csv)
-**Primary Data Source:**
+## 📂 REPOSITORY STRUCTURE
+
+<div align="left">
+
+```text
+MP-Maternal-Child-Health-Analytics/
+│
+├── README.md
+│
+├── MP_MCH_Dashboard.pbix
+│
+├── MP_Health_Analysis_1.png
+├── MP_Health_Analysis_2.png
+├── MP_Health_Analysis_3.png
+├── MP_Health_Analysis_4.png
+│
+└── data/
+    └── README.md
+```
+
+</div>
+
+---
+
+## 🚀 HOW TO EXPLORE THE DASHBOARD
+
+**STEP 01** — Download the Power BI report from this repository.
+
+**STEP 02** — Install Microsoft Power BI Desktop.
+
+**STEP 03** — Open the `.pbix` file.
+
+**STEP 04** — Navigate through the four analytical pages.
+
+**STEP 05** — Use district slicers to explore geographical differences.
+
+**STEP 06** — Right-click a district and select **Drill through → District Profile** to inspect its detailed scorecard.
+
+---
+
+## 📚 DATA SOURCE & REFERENCES
+
+**PRIMARY DATA SOURCE**
 
 National Family Health Survey (NFHS-5), 2019–21.
+
+**INSTITUTIONS**
 
 Ministry of Health and Family Welfare, Government of India.
 
 International Institute for Population Sciences (IIPS), Mumbai.
 
+**OFFICIAL REFERENCES**
+
 - [NFHS Official Website](https://rchiips.org/nfhs/)
 - [NFHS-5 India Report](https://rchiips.org/nfhs/NFHS-5Reports/NFHS-5_INDIA_REPORT.pdf)
 - [Ministry of Health and Family Welfare](https://mohfw.gov.in/)
 
-District-level indicators were used to construct the analytical dataset for Madhya Pradesh.
+**DATASET:** `MP_MCH_Analysis_Ready`
+
+**GEOGRAPHICAL COVERAGE:** 51 Districts of Madhya Pradesh.
+
+*The analysis uses prepared district-level indicators derived from NFHS-5. The survey period is 2019–21 and should not be interpreted as real-time health data.*
 
 ---
 
-## 11. Project Outcome
+## 📈 PROJECT IMPACT & LEARNING
 
-This project demonstrates the application of Business Intelligence and data analytics to real-world public health challenges.
+This project demonstrates how Business Intelligence tools can be applied to biological and public health data to make complex indicators more accessible and interpretable.
 
-By integrating maternal healthcare, child nutrition, financial protection, and socio-demographic indicators into an interactive Power BI environment, the project transforms district-level survey data into accessible analytical insights.
+Through four interconnected dashboards, the project brings together maternal healthcare, child nutrition, financial protection and socio-demographic dimensions into a unified analytical environment.
 
-**Key Deliverables:**
-- Four interactive analytical dashboard pages.
-- One hidden district-level drill-through page.
-- District-level maternal and child health benchmarking.
-- DAX-based KPI calculations.
-- Automated policy prioritization framework.
-- Socio-demographic correlation analysis.
-- Interactive geographical and comparative visualizations.
+### MAJOR DELIVERABLES
 
----
-
-## 12. Author
-
-**Ayush Tiwari**
-
-B.Tech – Bioengineering  
-VIT Bhopal University
-
-**Areas of Interest:**
-- Healthcare Analytics
-- Bioinformatics
-- Public Health Data Analysis
-- Business Intelligence
-- Data Visualization
-- Biotechnology and Data Science
+| Deliverable | Description |
+|:---:|---|
+| 4 Analytical Pages | Interactive Power BI dashboards |
+| 1 Drill-through Page | District-level detailed profile |
+| District Benchmarking | Maternal and child health comparisons |
+| DAX Implementation | KPI calculations and prioritization logic |
+| Policy Analysis | Rule-based intervention recommendations |
+| Data Visualization | Interactive geographical and statistical visuals |
 
 ---
 
-*Developed as an independent portfolio project using publicly available NFHS-5 data and Microsoft Power BI.*
+<div align="center">
+
+# 👨‍💻 PROJECT AUTHOR
+
+### Ayush Tiwari
+
+**B.Tech. Bioengineering | VIT Bhopal University**
+
+Interested in Healthcare Analytics, Biotechnology, Bioinformatics and Business Intelligence.
+
+---
+
+**Turning Public Health Data into Meaningful Insights.**
+
+*Independent Portfolio Project*
+
+**Microsoft Power BI | NFHS-5 (2019–21)**
+
+</div>
