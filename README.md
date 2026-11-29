@@ -406,7 +406,6 @@ The dashboard is intended as a public health analytics and decision-support prot
 ---
 
 ## 9. How to Run the Project
-Download Interactive Power BI Report (MP_MCH_Dashboard.pbix) | View Cleaned NFHS-5 Dataset (MP_MCH_Analysis_Ready.csv)
 1. Clone or download this GitHub repository.
 2. Download the Power BI file: `MP_MCH_Dashboard.pbix`.
 3. Install Microsoft Power BI Desktop.
@@ -418,7 +417,7 @@ Download Interactive Power BI Report (MP_MCH_Dashboard.pbix) | View Cleaned NFHS
 ---
 
 ## 10. Data Source and References
-
+Download Interactive Power BI Report (mp_child_maternal_analysis.pbit) | View Cleaned NFHS-5 Dataset (MP_MCH_Analysis_Ready.csv)
 **Primary Data Source:**
 
 National Family Health Survey (NFHS-5), 2019–21.
